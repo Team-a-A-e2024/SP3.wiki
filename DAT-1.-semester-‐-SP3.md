@@ -76,6 +76,7 @@ gamle ugeopgaver osv).
 
 # 6 Gode Råd
 **Prioritering**
+
 Løs hellere nogle delproblemer godt end alle overfladisk. Det er meget bedre
 udtrykkeligt at beslutte, at et specielt delproblem (fx. “brugeren skal kunne se sin
 liste over film”) slet ikke håndteres i systemet (og skrive det på en mangelliste!), end
@@ -84,6 +85,7 @@ delløsning kan komplicere den samlede softwareløsning, reducere dens brugbarhe
 vanskeliggøre videreudvikling.
 
 **Divide and Conquer**
+
 Lad være med at lave alt på én gang.
 Forsøg at se på hvert delproblem for sig, og løs hvert delproblem før I starter på
 noget nyt
@@ -92,6 +94,7 @@ brugere
 - Eksempel: Lav funktionalitet, som tillader brugeren at oprette sig som bruger
 
 **Start simpelt**
+
 Hvis noget virker meget uoverskueligt, så Solve a Simpler Problem First. Lav en
 løsning der er åbenlyst utilstrækkelig, men dog et skridt i den rigtige retning. Derefter
 er I meget klogere, og kan tage et nyt
