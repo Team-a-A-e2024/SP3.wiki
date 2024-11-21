@@ -21,7 +21,7 @@ gerne vil se.
 Vi laver i første omgang ikke nogen grafisk brugergrænseflade til systemet, men laver
 det rent tekstbaseret.
 
-# 3. Funktionelle krav
+# 3 Funktionelle krav
 Der er følgende krav til systemet:
 - Der skal være en startmenu (i tekst), hvor brugeren kan vælge mellem at
   - Oprette sig som bruger
@@ -61,7 +61,7 @@ kategorien ”Family”
 - I kan lave en grafisk brugergrænseflade med Processing eller med Java Swing
 eller Java FX
 
-# 4. Data
+# 4 Data
 I skal i løsningen hente data om film og serier fra .txt-filer, som I får udleveret. Start
 med at lave en funktion, som kan indlæse data fra filerne og fylde nogle ArrayLists
 med film, serier, episoder, etc.
